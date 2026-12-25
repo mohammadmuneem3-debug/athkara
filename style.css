@@ -841,3 +841,61 @@ button:focus-visible, select:focus-visible {
   margin: 20px auto;
   border-radius: 5px;
 }
+
+/* DAILY QURAN VERSE */
+
+.daily-verse-card {
+  text-align: center;
+}
+
+.daily-verse-label {
+  display: block;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.daily-verse-date {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.daily-verse-arabic {
+  font-size: 30px;
+  line-height: 2;
+  color: var(--gold-light);
+  margin: 20px 0;
+}
+
+.daily-verse-divider {
+  width: 60px;
+  height: 2px;
+  background: var(--gold);
+  margin: 20px auto;
+  border-radius: 5px;
+}
+
+.daily-verse-translation {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 18px 0;
+}
+
+.daily-verse-reference {
+  display: block;
+  color: var(--gold);
+  margin-top: 15px;
+}
+
+.daily-verse-reminder {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-style: italic;
+  margin-top: 20px;
+}
