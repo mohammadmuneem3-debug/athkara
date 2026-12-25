@@ -86,11 +86,160 @@ let currentVerse = 0;
 
 const hadiths = [
   {
-    title: "Remembering Allah",
-    text: "The example of one who remembers his Lord in comparison to one who does not remember his Lord is that of a living creature compared to a dead one.",
+    title: "Actions and Intentions",
+    text: "Actions are judged by intentions, and every person will have what they intended.",
+    source: "Sahih al-Bukhari 1"
+  },
+  {
+    title: "A True Muslim",
+    text: "A Muslim is the one from whose tongue and hands other Muslims are safe.",
+    source: "Sahih al-Bukhari 10"
+  },
+  {
+    title: "Wish Good for Others",
+    text: "None of you truly believes until he loves for his brother what he loves for himself.",
+    source: "Sahih al-Bukhari 13"
+  },
+  {
+    title: "Make Things Easy",
+    text: "Make things easy and do not make things difficult. Give glad tidings and do not drive people away.",
+    source: "Sahih al-Bukhari 69"
+  },
+  {
+    title: "Learn the Quran",
+    text: "The best among you are those who learn the Quran and teach it.",
+    source: "Sahih al-Bukhari 5027"
+  },
+{
+  title: "Speak Good or Remain Silent",
+  text: "Whoever believes in Allah and the Last Day should not harm their neighbour, honour their guest, and speak good or remain silent.",
+  source: "Sahih al-Bukhari 6018"
+},
+  {
+    title: "Do Not Become Angry",
+    text: "The Prophet ﷺ repeatedly advised: Do not become angry.",
+    source: "Sahih al-Bukhari 6116"
+  },
+  {
+    title: "Remember Allah",
+    text: "The example of one who remembers his Lord compared with one who does not is like the living and the dead.",
     source: "Sahih al-Bukhari 6407"
+  },
+  {
+    title: "The Virtue of Tasbih",
+    text: "Whoever says Subhan Allah wa bihamdihi one hundred times a day will have their sins forgiven, even if they are like the foam of the sea.",
+    source: "Sahih al-Bukhari 6405"
+  },
+  {
+    title: "Two Beautiful Expressions",
+    text: "Two expressions are light on the tongue, heavy on the scales, and beloved to the Most Merciful: Subhan Allah al-Azim and Subhan Allah wa bihamdihi.",
+    source: "Sahih al-Bukhari 6406"
+  }
+
+    ,
+  {
+    title: "Be Merciful",
+    text: "Those who are merciful will be shown mercy by the Most Merciful. Be merciful to those on earth, and the One above the heavens will have mercy upon you.",
+    source: "Jami at-Tirmidhi 1924"
+  },
+  {
+    title: "Believers Are Like One Body",
+    text: "The believers, in their mutual kindness, compassion and sympathy, are like one body. When one part suffers, the whole body responds with sleeplessness and fever.",
+    source: "Sahih al-Bukhari 6011"
+  },
+  {
+    title: "Show Mercy",
+    text: "He who does not show mercy to others will not be shown mercy.",
+    source: "Sahih al-Bukhari 6013"
+  },
+  {
+    title: "Care for Animals",
+    text: "There is a reward for serving any living creature.",
+    source: "Sahih al-Bukhari 6009"
+  },
+  {
+    title: "Planting Is Charity",
+    text: "If a Muslim plants a tree or sows seeds, and a bird, person or animal eats from it, it is regarded as charity for them.",
+    source: "Sahih al-Bukhari 2320"
+  },
+  {
+  title: "Everyday Acts of Charity",
+  text: "A good word is charity, and removing something harmful from the road is charity.",
+  source: "Sahih al-Bukhari 2989"
+},
+  {
+    title: "The Value of Charity",
+    text: "Protect yourself from the Fire, even if by giving half a date in charity.",
+    source: "Sahih al-Bukhari 1417"
+  },
+ {
+  title: "The Prophet's Ablution",
+  text: "The Prophet ﷺ used to perform ablution with one Mudd of water.",
+  source: "Sahih al-Bukhari 201"
+},
+{
+  title: "Faith and Good Character",
+  text: "The most complete believers in faith are those with the best character, and the best of you are those who are best to their women.",
+  source: "Jami at-Tirmidhi 1162"
+},
+  ,
+  {
+    title: "Every Good Deed Is Charity",
+    text: "Every good deed is charity.",
+    source: "Sahih al-Bukhari 6021"
+  },
+  {
+    title: "Be Strong in Faith",
+    text: "A strong believer is better and more beloved to Allah than a weak believer, and there is good in both.",
+    source: "Sahih Muslim 2664"
+  },
+  {
+    title: "Allah Looks at Your Heart",
+    text: "Allah does not look at your faces or your wealth, but He looks at your hearts and your deeds.",
+    source: "Sahih Muslim 2564c"
+  },
+  {
+    title: "Purification Is Half of Faith",
+    text: "Purification is half of faith.",
+    source: "Sahih Muslim 223"
+  },
+  {
+    title: "Help Your Brother",
+    text: "Whoever fulfils the needs of his brother, Allah will fulfil his needs. Whoever relieves a Muslim's distress, Allah will relieve his distress on the Day of Resurrection.",
+    source: "Sahih al-Bukhari 2442"
+  },
+  {
+    title: "Prayer in Congregation",
+    text: "Prayer in congregation is twenty-seven times superior to prayer offered individually.",
+    source: "Sahih al-Bukhari 645"
+  },
+  {
+    title: "Consistency in Good Deeds",
+    text: "The most beloved deeds to Allah are those done regularly, even if they are few.",
+    source: "Sahih al-Bukhari 6464"
+  },
+  {
+    title: "Truthfulness",
+    text: "Truthfulness leads to righteousness, and righteousness leads to Paradise.",
+    source: "Sahih al-Bukhari 6094"
+  },
+  {
+    title: "Guide Others to Good",
+    text: "Whoever guides someone to something good will have a reward similar to that of the person who does it.",
+    source: "Sahih Muslim 1893a"
+  },
+  {
+    title: "A Smile Is Charity",
+    text: "Your smiling in the face of your brother is charity.",
+    source: "Jami at-Tirmidhi 1956"
+  },
+  {
+    title: "Seek Knowledge",
+    text: "Whoever follows a path in pursuit of knowledge, Allah will make a path to Paradise easy for them.",
+    source: "Sunan Ibn Majah 225"
   }
 ];
+console.log("Total Hadiths:", hadiths.length);
 
 
 // DUAS FROM THE QURAN
@@ -325,30 +474,41 @@ document.getElementById("previousVerse").addEventListener("click", () => {
   displayVerse();
 });
 
-
-// HADITH DISPLAY
+// HADITH OF THE DAY
 function displayHadiths() {
   const container = document.getElementById("hadithContainer");
 
   container.innerHTML = "";
 
-  hadiths.forEach(hadith => {
-    const card = document.createElement("div");
+  // Get today's date
+  const today = new Date();
+  const startOfYear = new Date(today.getFullYear(), 0, 0);
+  const dayOfYear = Math.floor(
+    (today - startOfYear) / (1000 * 60 * 60 * 24)
+  );
 
-    card.className = "collection-card";
+  // Select one Hadith for today
+  const hadithIndex = (dayOfYear - 1) % hadiths.length;
+  const hadith = hadiths[hadithIndex];
 
-    const title = document.createElement("h3");
-    title.textContent = hadith.title;
+  // Create Hadith card
+  const card = document.createElement("div");
+  card.className = "collection-card";
 
-    const text = document.createElement("p");
-    text.textContent = hadith.text;
+  const label = document.createElement("small");
+  label.textContent = "HADITH OF THE DAY";
 
-    const source = document.createElement("small");
-    source.textContent = hadith.source;
+  const title = document.createElement("h3");
+  title.textContent = hadith.title;
 
-    card.append(title, text, source);
-    container.appendChild(card);
-  });
+  const text = document.createElement("p");
+  text.textContent = hadith.text;
+
+  const source = document.createElement("small");
+  source.textContent = hadith.source;
+
+  card.append(label, title, text, source);
+  container.appendChild(card);
 }
 
 
