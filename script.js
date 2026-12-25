@@ -77,6 +77,51 @@ const verses = [
   }
 ];
 
+// DAILY QURAN VERSE
+function displayDailyVerse() {
+  const container = document.getElementById("dailyVerseContainer");
+
+  if (!container) return;
+
+  const today = new Date();
+  const startOfYear = new Date(today.getFullYear(), 0, 0);
+  const dayOfYear = Math.floor(
+    (today - startOfYear) / (1000 * 60 * 60 * 24)
+  );
+
+  const verseIndex = (dayOfYear - 1) % verses.length;
+  const verse = verses[verseIndex];
+
+  container.innerHTML = `
+    <div class="collection-card daily-verse-card">
+      <small class="daily-verse-label">VERSE OF THE DAY</small>
+      <small class="daily-verse-date">
+  ${today.toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+  })}
+</small>
+      <small class="daily-verse-date">
+        ${today.toLocaleDateString("en-IN", {
+          day: "numeric",
+          month: "long",
+          year: "numeric"
+        })}
+      </small>
+      <div class="arabic-text daily-verse-arabic" dir="rtl">
+        ${verse.arabic}
+      </div>
+      <p class="daily-verse-translation">${verse.translation}</p>
+      <small class="daily-verse-reference">${verse.reference}</small>
+      <small class="daily-verse-reminder">
+        A new verse arrives tomorrow, InshaAllah.
+      </small>
+    </div>
+    <div class="daily-verse-divider"></div>
+  `;
+}
+
 
 let currentVerse = 0;
 
@@ -681,6 +726,7 @@ function updateDashboard() {
 function initializeAthkara() {
   updateDate();
   displayVerse();
+  displayDailyVerse();
   displayHadiths();
   displayDuas();
   displaySalah();

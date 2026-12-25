@@ -834,3 +834,10 @@ button:focus-visible, select:focus-visible {
   margin-top: 20px;
   font-style: italic;
 }
+.daily-verse-divider {
+  width: 60px;
+  height: 2px;
+  background: #d4af37;
+  margin: 20px auto;
+  border-radius: 5px;
+}
