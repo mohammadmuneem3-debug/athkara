@@ -134,9 +134,7 @@ const hadiths = [
     title: "Two Beautiful Expressions",
     text: "Two expressions are light on the tongue, heavy on the scales, and beloved to the Most Merciful: Subhan Allah al-Azim and Subhan Allah wa bihamdihi.",
     source: "Sahih al-Bukhari 6406"
-  }
-
-    ,
+  },
   {
     title: "Be Merciful",
     text: "Those who are merciful will be shown mercy by the Most Merciful. Be merciful to those on earth, and the One above the heavens will have mercy upon you.",
@@ -182,7 +180,7 @@ const hadiths = [
   text: "The most complete believers in faith are those with the best character, and the best of you are those who are best to their women.",
   source: "Jami at-Tirmidhi 1162"
 },
-  ,
+  
   {
     title: "Every Good Deed Is Charity",
     text: "Every good deed is charity.",
