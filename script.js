@@ -33,6 +33,7 @@ function saveData() {
 // QURAN VERSES
 // English meanings with Quran references.
 
+
 const verses = [
   {
     arabic: "وَاذْكُرُوا اللَّهَ كَثِيرًا",
@@ -48,8 +49,34 @@ const verses = [
     arabic: "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
     translation: "Surely in the remembrance of Allah do hearts find comfort.",
     reference: "Surah Ar-Ra'd 13:28"
+  },
+  {
+    arabic: "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+    translation: "Allah does not burden a soul beyond what it can bear.",
+    reference: "Surah Al-Baqarah 2:286"
+  },
+  {
+    arabic: "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+    translation: "Indeed, with hardship comes ease.",
+    reference: "Surah Ash-Sharh 94:5"
+  },
+  {
+    arabic: "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنْتُمُ الْأَعْلَوْنَ إِنْ كُنْتُمْ مُؤْمِنِينَ",
+    translation: "Do not lose heart or grieve; you will have the upper hand if you are believers.",
+    reference: "Surah Ali 'Imran 3:139"
+  },
+  {
+    arabic: "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+    translation: "Allah is sufficient for us, and He is the best Disposer of affairs.",
+    reference: "Surah Ali 'Imran 3:173"
+  },
+  {
+    arabic: "وَهُوَ مَعَكُمْ أَيْنَ مَا كُنْتُمْ",
+    translation: "And He is with you wherever you are.",
+    reference: "Surah Al-Hadid 57:4"
   }
 ];
+
 
 let currentVerse = 0;
 
