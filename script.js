@@ -78,12 +78,18 @@ const verses = [
 ];
 
 // DAILY QURAN VERSE
+
+// DAILY QURAN VERSE
+// DAILY QURAN VERSE
+
+
 function displayDailyVerse() {
   const container = document.getElementById("dailyVerseContainer");
 
   if (!container) return;
 
   const today = new Date();
+
   const startOfYear = new Date(today.getFullYear(), 0, 0);
   const dayOfYear = Math.floor(
     (today - startOfYear) / (1000 * 60 * 60 * 24)
@@ -92,38 +98,73 @@ function displayDailyVerse() {
   const verseIndex = (dayOfYear - 1) % verses.length;
   const verse = verses[verseIndex];
 
-  container.innerHTML = `
-    <div class="collection-card daily-verse-card">
-      <small class="daily-verse-label">VERSE OF THE DAY</small>
-      <small class="daily-verse-date">
-  ${today.toLocaleDateString("en-IN", {
+  // Create one daily verse card
+  const card = document.createElement("div");
+  card.className = "collection-card daily-verse-card";
+
+  const label = document.createElement("small");
+  label.className = "daily-verse-label";
+  label.textContent = "VERSE OF THE DAY";
+
+  // Only ONE date element
+  const date = document.createElement("small");
+  date.className = "daily-verse-date";
+  date.textContent = today.toLocaleDateString("en-IN", {
     day: "numeric",
     month: "long",
     year: "numeric"
-  })}
-</small>
-      <small class="daily-verse-date">
-        ${today.toLocaleDateString("en-IN", {
-          day: "numeric",
-          month: "long",
-          year: "numeric"
-        })}
-      </small>
-      <div class="arabic-text daily-verse-arabic" dir="rtl">
-        ${verse.arabic}
-      </div>
-      <p class="daily-verse-translation">${verse.translation}</p>
-      <small class="daily-verse-reference">${verse.reference}</small>
-      <small class="daily-verse-reminder">
-        A new verse arrives tomorrow, InshaAllah.
-      </small>
-    </div>
-    <div class="daily-verse-divider"></div>
-  `;
+  });
+
+  const arabic = document.createElement("div");
+  arabic.className = "arabic-text daily-verse-arabic";
+  arabic.dir = "rtl";
+  arabic.textContent = verse.arabic;
+
+  const divider = document.createElement("div");
+  divider.className = "daily-verse-divider";
+
+  const translation = document.createElement("p");
+  translation.className = "daily-verse-translation";
+  translation.textContent = verse.translation;
+
+  const reference = document.createElement("small");
+  reference.className = "daily-verse-reference";
+  reference.textContent = verse.reference;
+
+  const reminder = document.createElement("small");
+  reminder.className = "daily-verse-reminder";
+  reminder.textContent =
+    "A new verse arrives tomorrow, InshaAllah.";
+
+  card.append(
+    label,
+    date,
+    arabic,
+    divider,
+    translation,
+    reference,
+    reminder
+  );
+
+  // Replace old content completely
+  container.replaceChildren(card);
+
+  // Update Home page
+  document.getElementById("homeVerseArabic").textContent =
+    verse.arabic;
+
+  document.getElementById("homeVerseTranslation").textContent =
+    verse.translation;
+
+  document.getElementById("homeVerseReference").textContent =
+    verse.reference;
 }
 
 
+
+
 let currentVerse = 0;
+let dailyVerseIndex = 0;
 
 
 // HADITH COLLECTION
@@ -485,26 +526,20 @@ document.getElementById("resetDhikr").addEventListener("click", () => {
 
 
 // QURAN DISPLAY
+// QURAN DISPLAY
 function displayVerse() {
   const verse = verses[currentVerse];
 
-  document.getElementById("quranArabic").textContent =
-    verse.arabic;
+  document.getElementById("quranArabic").textContent = verse.arabic;
+  document.getElementById("quranTranslation").textContent = verse.translation;
+  document.getElementById("quranReference").textContent = verse.reference;
 
-  document.getElementById("quranTranslation").textContent =
-    verse.translation;
+  // Keep Home page showing the daily verse
+  const dailyVerse = verses[dailyVerseIndex];
 
-  document.getElementById("quranReference").textContent =
-    verse.reference;
-
-  document.getElementById("homeVerseArabic").textContent =
-    verses[0].arabic;
-
-  document.getElementById("homeVerseTranslation").textContent =
-    verses[0].translation;
-
-  document.getElementById("homeVerseReference").textContent =
-    verses[0].reference;
+  document.getElementById("homeVerseArabic").textContent = dailyVerse.arabic;
+  document.getElementById("homeVerseTranslation").textContent = dailyVerse.translation;
+  document.getElementById("homeVerseReference").textContent = dailyVerse.reference;
 }
 
 document.getElementById("nextVerse").addEventListener("click", () => {
@@ -534,6 +569,12 @@ function displayHadiths() {
   // Select one Hadith for today
   const hadithIndex = (dayOfYear - 1) % hadiths.length;
   const hadith = hadiths[hadithIndex];
+  // Update the Home page Hadith preview
+const homeHadith = document.querySelector(".hadith-preview");
+
+if (homeHadith) {
+  homeHadith.textContent = hadith.text;
+}
 
   // Create Hadith card
   const card = document.createElement("div");
