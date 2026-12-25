@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATHKARA | Remember Allah Every Day</title>
+  <meta name="description" content="ATHKARA - Your daily Islamic companion for Dhikr, Quran, Duas, Salah and good deeds.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon">أ</div>
+      <div>
+        <h2>ATHKARA</h2>
+        <p>REMEMBER ALLAH</p>
+      </div>
+    </div>
+
+    <nav class="navigation">
+      <p class="nav-heading">MAIN MENU</p>
+      <button class="nav-link active" data-page="home">⌂ Dashboard</button>
+      <button class="nav-link" data-page="dhikr">◉ Digital Tasbeeh</button>
+      <button class="nav-link" data-page="quran">۞ Quran Reminder</button>
+      <button class="nav-link" data-page="hadith">✧ Hadith</button>
+      <button class="nav-link" data-page="dua">☪ Dua Collection</button>
+
+      <p class="nav-heading">DAILY LIFE</p>
+      <button class="nav-link" data-page="salah">☾ Salah Tracker</button>
+      <button class="nav-link" data-page="deeds">♡ Good Deeds</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-message">
+        <span>✦</span>
+        <p>And remember Allah often.</p>
+        <small>Quran 33:41</small>
+      </div>
+      <p class="copyright">ATHKARA © 2026</p>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <div class="welcome">
+        <p>YOUR DAILY ISLAMIC COMPANION</p>
+        <h2 id="pageTitle">Assalamu Alaikum 🤍</h2>
+      </div>
+      <div class="topbar-right">
+        <div class="date-display" id="currentDate"></div>
+        <div class="profile-icon">أ</div>
+      </div>
+    </header>
+
+    <!-- HOME -->
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">✦ A MOMENT OF REMEMBRANCE</span>
+          <h1>Bring your heart<br>closer to <span>Allah.</span></h1>
+          <p>Take a moment from your busy day. Remember Allah, reflect and find peace.</p>
+          <button class="primary-button" data-goto="dhikr">Start Dhikr →</button>
+        </div>
+        <div class="hero-decoration">
+          <div class="moon">☾</div>
+          <div class="star">✦</div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR DAILY ROUTINE</p>
+          <h2>Today's Overview</h2>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">◉</div>
+          <p>Dhikr Count</p>
+          <h2 id="homeDhikr">0</h2>
+          <small>Total remembrance today</small>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">☾</div>
+          <p>Salah Completed</p>
+          <h2 id="homeSalah">0 / 5</h2>
+          <small>Today's prayers</small>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">♡</div>
+          <p>Good Deeds</p>
+          <h2 id="homeDeeds">0</h2>
+          <small>Completed today</small>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">✧</div>
+          <p>Daily Progress</p>
+          <h2 id="homeProgress">0%</h2>
+          <small>Your daily activity</small>
+        </div>
+      </div>
+
+      <div class="content-grid">
+        <div class="content-card daily-verse">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">DAILY QURAN</p>
+              <h3>Verse of the Day</h3>
+            </div>
+            <span class="card-symbol">۞</span>
+          </div>
+          <div class="arabic-text" id="homeVerseArabic">وَاذْكُرُوا اللَّهَ كَثِيرًا</div>
+          <p id="homeVerseTranslation">And remember Allah often.</p>
+          <small id="homeVerseReference">Surah Al-Ahzab 33:41</small>
+        </div>
+
+        <div class="content-card daily-hadith">
+          <div class="card-header">
+            <div>
+              <p class="eyebrow">DAILY WISDOM</p>
+              <h3>Hadith Reminder</h3>
+            </div>
+            <span class="card-symbol">✧</span>
+          </div>
+          <p class="hadith-preview">The best remembrance is the remembrance of Allah.</p>
+          <button class="text-button" data-goto="hadith">Explore Hadith →</button>
+        </div>
+      </div>
+
+      <div class="content-card quick-actions">
+        <p class="eyebrow">QUICK ACCESS</p>
+        <h3>Make time for remembrance</h3>
+        <div class="action-grid">
+          <button data-goto="dhikr">◉ <span>Start Dhikr</span></button>
+          <button data-goto="quran">۞ <span>Read Quran</span></button>
+          <button data-goto="dua">☪ <span>Read Duas</span></button>
+          <button data-goto="salah">☾ <span>Track Salah</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TASBEEH -->
+    <section class="page" id="dhikr">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">REMEMBER YOUR CREATOR</p>
+          <h2>Digital Tasbeeh</h2>
+          <p>Take a moment and remember Allah.</p>
+        </div>
+      </div>
+
+      <div class="tasbeeh-card">
+        <p class="eyebrow">SELECT YOUR DHIKR</p>
+        <select id="dhikrSelect">
+          <option value="SubhanAllah">SubhanAllah</option>
+          <option value="Alhamdulillah">Alhamdulillah</option>
+          <option value="Allahu Akbar">Allahu Akbar</option>
+          <option value="Astaghfirullah">Astaghfirullah</option>
+          <option value="La ilaha illallah">La ilaha illallah</option>
+        </select>
+
+        <div class="tasbeeh-circle">
+          <p id="dhikrCount">0</p>
+          <small>REMEMBRANCES</small>
+        </div>
+
+        <p class="target-text">Target: <span id="targetDisplay">33</span></p>
+        <div class="target-controls">
+          <button data-target="33">33</button>
+          <button data-target="100">100</button>
+          <button data-target="1000">1000</button>
+        </div>
+        <button class="tasbeeh-button" id="tasbeehButton">TAP TO COUNT</button>
+        <button class="reset-button" id="resetDhikr">↻ Reset Counter</button>
+      </div>
+    </section>
+
+    <!-- QURAN -->
+    <section class="page" id="quran">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WORDS OF ALLAH</p>
+          <h2>Quran Reminder</h2>
+          <p>Read, reflect and remember.</p>
+        </div>
+      </div>
+      <div class="content-card">
+        <p class="eyebrow">VERSE OF THE DAY</p>
+        <div class="arabic-text" id="quranArabic"></div>
+        <p id="quranTranslation"></p>
+        <small id="quranReference"></small>
+        <div class="verse-navigation">
+          <button id="previousVerse">← Previous</button>
+          <button id="nextVerse">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HADITH -->
+    <section class="page" id="hadith">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PROPHETIC WISDOM</p>
+          <h2>Hadith Collection</h2>
+          <p>Learn from the teachings of Prophet Muhammad ﷺ.</p>
+        </div>
+      </div>
+      <div id="hadithContainer" class="collection-grid"></div>
+    </section>
+
+    <!-- DUAS -->
+    <section class="page" id="dua">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CALL UPON ALLAH</p>
+          <h2>Dua Collection</h2>
+          <p>Beautiful supplications for everyday life.</p>
+        </div>
+      </div>
+      <div id="duaContainer" class="collection-grid"></div>
+    </section>
+
+    <!-- SALAH -->
+    <section class="page" id="salah">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BUILD YOUR DAILY ROUTINE</p>
+          <h2>Salah Tracker</h2>
+          <p>Keep track of your five daily prayers.</p>
+        </div>
+      </div>
+      <div class="content-card">
+        <div class="card-header">
+          <h3>Today's Prayers</h3>
+          <span id="salahCount">0 / 5</span>
+        </div>
+        <div id="salahList"></div>
+        <div class="progress-track">
+          <div id="salahProgress" class="progress-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOD DEEDS -->
+    <section class="page" id="deeds">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SMALL ACTS, GREAT MEANING</p>
+          <h2>Good Deeds</h2>
+          <p>Make kindness part of your everyday life.</p>
+        </div>
+      </div>
+      <div class="content-card">
+        <h3>Today's Good Deeds</h3>
+        <p>Choose an action and mark it when completed.</p>
+        <div id="deedsList"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <h3>ATHKARA</h3>
+      <p>Remember Allah. Every day.</p>
+      <small>Created with care by Mohammad Muneem</small>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
