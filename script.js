@@ -473,6 +473,7 @@ document.getElementById("previousVerse").addEventListener("click", () => {
 });
 
 // HADITH OF THE DAY
+
 function displayHadiths() {
   const container = document.getElementById("hadithContainer");
 
@@ -496,6 +497,18 @@ function displayHadiths() {
   const label = document.createElement("small");
   label.textContent = "HADITH OF THE DAY";
 
+  // Today's date
+  const dateLabel = document.createElement("small");
+  dateLabel.textContent = today.toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "long",
+    year: "numeric"
+  });
+
+  // Daily reminder
+  const reminder = document.createElement("small");
+  reminder.textContent = "A new Hadith arrives tomorrow, InshaAllah.";
+
   const title = document.createElement("h3");
   title.textContent = hadith.title;
 
@@ -505,9 +518,10 @@ function displayHadiths() {
   const source = document.createElement("small");
   source.textContent = hadith.source;
 
-  card.append(label, title, text, source);
+  card.append(label, dateLabel, title, text, source, reminder);
   container.appendChild(card);
 }
+
 
 
 // DUA DISPLAY
