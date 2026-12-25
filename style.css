@@ -809,3 +809,28 @@ button:focus-visible, select:focus-visible {
     font-size: 27px;
   }
 }
+/* HADITH OF THE DAY STYLING */
+
+.hadith-label {
+  display: block;
+  color: #d4af37;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.hadith-date {
+  display: block;
+  color: #c5a85c;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.hadith-reminder {
+  display: block;
+  color: #a8b8aa;
+  font-size: 12px;
+  margin-top: 20px;
+  font-style: italic;
+}

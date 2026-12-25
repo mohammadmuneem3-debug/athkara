@@ -497,6 +497,7 @@ function displayHadiths() {
   const label = document.createElement("small");
   label.textContent = "HADITH OF THE DAY";
 
+
   // Today's date
   const dateLabel = document.createElement("small");
   dateLabel.textContent = today.toLocaleDateString("en-IN", {
@@ -508,6 +509,9 @@ function displayHadiths() {
   // Daily reminder
   const reminder = document.createElement("small");
   reminder.textContent = "A new Hadith arrives tomorrow, InshaAllah.";
+ label.className = "hadith-label";
+dateLabel.className = "hadith-date";
+reminder.className = "hadith-reminder";
 
   const title = document.createElement("h3");
   title.textContent = hadith.title;
